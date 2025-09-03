@@ -1,0 +1,36 @@
+{
+    "control_name": "MakerChecker_1088845",
+    "run_id": "7b29d654-cb75-4177-834b-f719f7447834",
+    "status": "APPROVED",
+    "reason": "Action approved by checker 'Bob'. Looks good to me.",
+    "inputs": {
+        "maker_details": {
+            "id": "maker_001",
+            "name": "Alice"
+        },
+        "checker_details": {
+            "id": "checker_001",
+            "name": "Bob",
+            "decision": "APPROVED",
+            "notes": "Looks good to me."
+        },
+        "action_details": {
+            "type": "DATABASE_UPDATE",
+            "payload": {
+                "query": "UPDATE users SET status='ACTIVE' WHERE id=123;"
+            }
+        },
+        "associated_evidence": {
+            "request_ticket": "REQ-123"
+        }
+    },
+    "config_used": {
+        "description": "Configuration for the Maker-Checker control.",
+        "enabled": true
+    },
+    "evidence_metadata": {
+        "source": "MakerChecker_1088845_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T05:10:49.312127Z"
+    }
+}

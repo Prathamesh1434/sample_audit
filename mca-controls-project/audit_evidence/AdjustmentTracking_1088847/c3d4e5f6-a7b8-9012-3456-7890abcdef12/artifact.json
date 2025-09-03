@@ -1,0 +1,34 @@
+{
+    "control_name": "AdjustmentTracking_1088847",
+    "run_id": "c3d4e5f6-a7b8-9012-3456-7890abcdef12",
+    "status": "APPROVED",
+    "reason": "Adjustment approved by checker 'Eve'. Approved.",
+    "inputs": {
+        "adjustment_id": "ADJ-2025-09-010",
+        "control_name": "User Data Correction",
+        "maker_info": {
+            "id": "user_dave",
+            "name": "Dave"
+        },
+        "rows_affected": 10,
+        "before_after_sample": "--- before\n- ID: 456, Email: test@old.com\n+++ after\n+ ID: 456, Email: test@new.com",
+        "approval": {
+            "checker_info": {
+                "id": "user_eve",
+                "name": "Eve"
+            },
+            "decision": "APPROVED",
+            "notes": "Approved."
+        }
+    },
+    "config_used": {
+        "description": "Configuration for the Adjustment Tracking control.",
+        "enabled": true,
+        "rows_affected_threshold": 100
+    },
+    "evidence_metadata": {
+        "source": "AdjustmentTracking_1088847_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T05:32:00Z"
+    }
+}

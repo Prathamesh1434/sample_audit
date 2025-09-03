@@ -1,0 +1,27 @@
+{
+    "control_name": "DataProviderSLA_1088848",
+    "run_id": "d4e5f6a7-b8c9-0123-4567-890abcdef123",
+    "status": "BREACHED_SLA",
+    "summary": "File 'daily_feed_20250903.csv' from 'Provider ABC' breached SLA by 30.00 mins. Total delay: 90.00 mins.",
+    "within_sla": false,
+    "delay_minutes": "90.00",
+    "inputs": {
+        "provider_info": {
+            "id": "prov_abc",
+            "name": "Provider ABC"
+        },
+        "provider_file_name": "daily_feed_20250903.csv",
+        "expected_time": "2025-09-03T08:00:00Z",
+        "actual_time": "2025-09-03T09:30:00Z"
+    },
+    "config_used": {
+        "description": "Configuration for the Data Provider SLA control.",
+        "enabled": true,
+        "sla_delay_minutes": 60
+    },
+    "evidence_metadata": {
+        "source": "DataProviderSLA_1088848_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T05:34:00Z"
+    }
+}

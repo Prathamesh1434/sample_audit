@@ -1,0 +1,24 @@
+{
+    "control_name": "VarianceAnalysis_1080360",
+    "run_id": "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+    "status": "FAIL",
+    "metric_name": "API Error Rate",
+    "inputs": {
+        "metric_name": "API Error Rate",
+        "current_period_value": 1.3,
+        "previous_period_value": 1.0,
+        "rca_provided": false
+    },
+    "variance_pct": "30.00",
+    "thresholds_used": {
+        "warn_pct": 10.0,
+        "fail_pct": 25.0
+    },
+    "rca_required": true,
+    "summary": "'API Error Rate' variance of 30.00% exceeded failure threshold of 25.0%. RCA is required.",
+    "evidence_metadata": {
+        "source": "VarianceAnalysis_1080360_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T05:14:00Z"
+    }
+}

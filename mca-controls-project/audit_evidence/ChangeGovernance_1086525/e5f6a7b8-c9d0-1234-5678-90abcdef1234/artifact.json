@@ -1,0 +1,19 @@
+{
+    "control_name": "ChangeGovernance_1086525",
+    "run_id": "e5f6a7b8-c9d0-1234-5678-90abcdef1234",
+    "change_request_id": "CR-2025-015",
+    "status": "PENDING_REVIEW",
+    "summary": "Change request CR-2025-015 submitted and is pending review.",
+    "inputs": {
+        "change_request_id": "CR-2025-015",
+        "maker_details": {"id": "dev_gina", "name": "Gina"},
+        "requested_diffs": "-    warn_pct: 10.0\n+    warn_pct: 12.5",
+        "submission_timestamp": "2025-09-03T10:00:00Z",
+        "checker_approval": null
+    },
+    "evidence_metadata": {
+        "source": "ChangeGovernance_1086525_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T10:00:15Z"
+    }
+}

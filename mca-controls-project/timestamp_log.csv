@@ -1,0 +1,2 @@
+log_timestamp,provider_name,file_name,expected_time,actual_time,delay_minutes
+2025-09-03T05:34:00Z,Provider ABC,daily_feed_20250903.csv,2025-09-03T08:00:00Z,2025-09-03T09:30:00Z,90.00

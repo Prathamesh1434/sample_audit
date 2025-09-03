@@ -1,0 +1,41 @@
+{
+  "manifest_version": "1.0",
+  "generated_at": "2025-09-03T12:30:00Z",
+  "controls": [
+    {
+      "control_name": "MakerChecker_1088845",
+      "description": "Ensures that any action is reviewed by a second person.",
+      "sample_evidence_path": "audit_evidence/MakerChecker_1088845/7b29d654-cb75-4177-834b-f719f7447834/artifact.json"
+    },
+    {
+      "control_name": "VarianceAnalysis_1080360",
+      "description": "Analyzes the variance of a metric between two periods.",
+      "sample_evidence_path": "audit_evidence/VarianceAnalysis_1080360/a1b2c3d4-e5f6-7890-1234-567890abcdef/artifact.json"
+    },
+    {
+      "control_name": "PeriodicReviews_1080300",
+      "description": "Formalizes and records the periodic review of control execution artifacts.",
+      "sample_evidence_path": "audit_evidence/PeriodicReviews_1080300/b2c3d4e5-f6a7-8901-2345-67890abcdef1/artifact.json"
+    },
+    {
+      "control_name": "AdjustmentTracking_1088847",
+      "description": "Tracks manual adjustments to data, ensuring they are documented and approved.",
+      "sample_evidence_path": "audit_evidence/AdjustmentTracking_1088847/c3d4e5f6-a7b8-9012-3456-7890abcdef12/artifact.json"
+    },
+    {
+      "control_name": "DataProviderSLA_1088848",
+      "description": "Monitors the timeliness of data deliveries from third-party providers.",
+      "sample_evidence_path": "audit_evidence/DataProviderSLA_1088848/d4e5f6a7-b8c9-0123-4567-890abcdef123/artifact.json"
+    },
+    {
+      "control_name": "ChangeGovernance_1086525",
+      "description": "Governs changes to critical configuration files.",
+      "sample_evidence_path": "audit_evidence/ChangeGovernance_1086525/f6a7b8c9-d0e1-2345-6789-0abcdef12345/artifact.json"
+    },
+    {
+      "control_name": "DataProviderControls_1088844",
+      "description": "Performs data quality checks on data received from a provider.",
+      "sample_evidence_path": "audit_evidence/DataProviderControls_1088844/a7b8c9d0-e1f2-3456-7890-bcdef1234567/artifact.json"
+    }
+  ]
+}

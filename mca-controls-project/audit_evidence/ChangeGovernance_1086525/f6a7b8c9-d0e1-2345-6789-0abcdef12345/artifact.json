@@ -1,0 +1,23 @@
+{
+    "control_name": "ChangeGovernance_1086525",
+    "run_id": "f6a7b8c9-d0e1-2345-6789-0abcdef12345",
+    "change_request_id": "CR-2025-015",
+    "status": "APPROVED",
+    "summary": "Change request CR-2025-015 was approved and applied successfully.",
+    "inputs": {
+        "change_request_id": "CR-2025-015",
+        "maker_details": {"id": "dev_gina", "name": "Gina"},
+        "requested_diffs": "-    warn_pct: 10.0\n+    warn_pct: 12.5",
+        "submission_timestamp": "2025-09-03T10:00:00Z",
+        "checker_approval": {
+            "checker_details": {"id": "mgr_hank", "name": "Hank"},
+            "decision": "APPROVED",
+            "notes": "Change is acceptable."
+        }
+    },
+    "evidence_metadata": {
+        "source": "ChangeGovernance_1086525_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T11:30:00Z"
+    }
+}

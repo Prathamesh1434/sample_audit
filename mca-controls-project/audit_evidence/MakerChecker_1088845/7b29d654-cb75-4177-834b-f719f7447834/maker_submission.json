@@ -1,0 +1,21 @@
+{
+    "maker_details": {
+        "id": "maker_001",
+        "name": "Alice"
+    },
+    "checker_details": {
+        "id": "checker_001",
+        "name": "Bob",
+        "decision": "APPROVED",
+        "notes": "Looks good to me."
+    },
+    "action_details": {
+        "type": "DATABASE_UPDATE",
+        "payload": {
+            "query": "UPDATE users SET status='ACTIVE' WHERE id=123;"
+        }
+    },
+    "associated_evidence": {
+        "request_ticket": "REQ-123"
+    }
+}

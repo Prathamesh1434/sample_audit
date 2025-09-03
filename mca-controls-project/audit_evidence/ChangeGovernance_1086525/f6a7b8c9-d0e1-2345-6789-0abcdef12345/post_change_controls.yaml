@@ -1,0 +1,55 @@
+# Configuration for all MCA Controls
+
+# MakerChecker_1088845
+# No specific thresholds mentioned in the workflow.
+# Adding a placeholder section for future enhancements.
+MakerChecker_1088845:
+  description: "Configuration for the Maker-Checker control."
+  enabled: true
+
+# VarianceAnalysis_1080360
+VarianceAnalysis_1080360:
+  description: "Configuration for the Variance Analysis control."
+  enabled: true
+  thresholds:
+    warn_pct: 12.5  # Warning threshold for variance percentage
+    fail_pct: 25.0  # Failure threshold for variance percentage
+
+# PeriodicReviews_1080300
+PeriodicReviews_1080300:
+  description: "Configuration for the Periodic Reviews control."
+  enabled: true
+  # Due date for reviews, e.g., number of days after period ends.
+  review_period_days: 30
+
+# AdjustmentTracking_1088847
+AdjustmentTracking_1088847:
+  description: "Configuration for the Adjustment Tracking control."
+  enabled: true
+  # Number of rows affected above which checker approval becomes mandatory.
+  rows_affected_threshold: 100
+
+# DataProviderSLA_1088848
+DataProviderSLA_1088848:
+  description: "Configuration for the Data Provider SLA control."
+  enabled: true
+  # Maximum allowed delay in minutes before it's considered an SLA breach.
+  sla_delay_minutes: 60
+
+# ChangeGovernance_1086525
+ChangeGovernance_1086525:
+  description: "Configuration for the Change Governance control."
+  enabled: true
+  # Time in hours after which a pending review is escalated.
+  sla_review_hours: 48
+
+# DataProviderControls_1088844
+DataProviderControls_1088844:
+  description: "Configuration for the Data Provider Controls."
+  enabled: true
+  # Thresholds for data quality checks.
+  completeness_threshold_pct: 99.5
+  accuracy_threshold_pct: 1.0 # Max allowed difference percentage
+  # List of mandatory fields that must be present.
+  # Using a placeholder value as the actual fields are not specified.
+  mandatory_fields: TODO # Example: ["transaction_id", "amount", "currency"]

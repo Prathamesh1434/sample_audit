@@ -1,0 +1,26 @@
+{
+    "control_name": "PeriodicReviews_1080300",
+    "run_id": "b2c3d4e5-f6a7-8901-2345-67890abcdef1",
+    "status": "REVIEW_COMPLETED",
+    "summary": "All artifacts verified present. Review completed and signed off.",
+    "review_period": "2025-08",
+    "missing_artifacts_count": 0,
+    "verified_artifacts_count": 2,
+    "inputs": {
+        "review_period": "2025-08",
+        "aggregated_results": [
+            "audit_evidence/MakerChecker_1088845/7b29d654-cb75-4177-834b-f719f7447834/artifact.json",
+            "audit_evidence/VarianceAnalysis_1080360/a1b2c3d4-e5f6-7890-1234-567890abcdef/artifact.json"
+        ],
+        "reviewer_info": {
+            "id": "manager_01",
+            "name": "Sheila"
+        },
+        "notes": "All controls reviewed and found to be operating effectively."
+    },
+    "evidence_metadata": {
+        "source": "PeriodicReviews_1080300_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T05:17:00Z"
+    }
+}

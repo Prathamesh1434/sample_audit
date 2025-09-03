@@ -1,0 +1,34 @@
+{
+    "control_name": "DataProviderControls_1088844",
+    "run_id": "a7b8c9d0-e1f2-3456-7890-bcdef1234567",
+    "status": "REJECTED",
+    "summary": "Data quality checks failed. Completeness OK (100.00%). Accuracy FAILED. Max difference of 50.00% exceeds threshold of 1.0%.",
+    "completeness_ok": true,
+    "accuracy_ok": false,
+    "results": {
+        "completeness": "Completeness OK (100.00%).",
+        "accuracy": "Accuracy FAILED. Max difference of 50.00% exceeds threshold of 1.0%."
+    },
+    "inputs": {
+        "provider_name": "Provider QRS",
+        "file_name": "feed.xml",
+        "data_summary": {
+            "expected_row_count": 100,
+            "received_row_count": 100,
+            "missing_mandatory_fields": {},
+            "accuracy_checks": [
+                {
+                    "record_id": "x-9",
+                    "value": 150,
+                    "reference_value": 100,
+                    "difference_pct": 50.0
+                }
+            ]
+        }
+    },
+    "evidence_metadata": {
+        "source": "DataProviderControls_1088844_run_script",
+        "collected_by": "Jules",
+        "collected_at": "2025-09-03T12:00:00Z"
+    }
+}

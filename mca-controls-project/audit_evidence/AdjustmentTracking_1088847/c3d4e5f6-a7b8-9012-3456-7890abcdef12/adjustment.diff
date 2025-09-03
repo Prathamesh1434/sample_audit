@@ -1,0 +1,4 @@
+--- before
+- ID: 456, Email: test@old.com
++++ after
++ ID: 456, Email: test@new.com
